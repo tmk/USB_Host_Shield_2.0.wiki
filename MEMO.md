@@ -1,5 +1,7 @@
 
 # OutTransfer() breaks first byte of data when NAK
+https://github.com/felis/USB_Host_Shield_2.0/issues/462
+
 OutTransfer() have to write only first byte into FIFO again when it gets NAK and resends data, according to Maxim Application Note 4000.
 
 https://www.maximintegrated.com/en/app-notes/index.mvp/id/4000
